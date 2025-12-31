@@ -3,7 +3,7 @@
 using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
-using PaymentService.Application.Common.Behaviours;
+using Shared.Common.Behaviours;
 
 namespace PaymentService.Application;
 

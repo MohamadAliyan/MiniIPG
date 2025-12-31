@@ -1,4 +1,6 @@
 ﻿
+using FluentValidation;
+
 namespace Authentication.Application.AuthorizationCommands;
 
 public record CreateUserCommand(
@@ -12,3 +14,4 @@ public record CreateUserCommand(
         => await UserService.CreateAsync(request.user, request.role);
     }
 }
+
